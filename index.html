@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Muhammad Chofi Azwari - Siswa SMK PPLG</title>
+    <!-- Font Google Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background-color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            padding: 16px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #1e293b;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .logo span {
+            color: #1d4ed8;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #64748b;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #1d4ed8;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0 30px;
+        }
+
+        /* CSS Foto Profil */
+        .profile-wrapper {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #1d4ed8;
+            padding: 4px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(29, 78, 216, 0.15);
+        }
+
+        /* Judul Section */
+        .section-title {
+            text-align: center;
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .underline {
+            width: 50px;
+            height: 4px;
+            background-color: #1d4ed8;
+            margin: 0 auto 24px;
+            border-radius: 2px;
+        }
+
+        .section-desc {
+            text-align: center;
+            color: #64748b;
+            font-size: 1rem;
+            margin-bottom: 32px;
+        }
+
+        /* Card Biodata (Tentang Saya) */
+        .info-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 22px;
+            text-align: center;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .info-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #1d4ed8;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .info-value {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1e293b;
+        }
+
+        /* Card Skill (Yang Sedang Dipelajari) */
+        .skill-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 30px 24px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+            transition: border-color 0.3s, transform 0.2s;
+        }
+
+        .skill-card:hover {
+            border-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .skill-icon {
+            width: 54px;
+            height: 54px;
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            margin: 0 auto 18px;
+        }
+
+        .skill-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .skill-card p {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        /* Card Tugas & Latihan */
+        .project-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            overflow: hidden;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        }
+
+        .project-banner {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            color: #ffffff;
+            font-size: 1.35rem;
+            font-weight: 700;
+        }
+
+        .bg-blue {
+            background-color: #1d4ed8;
+        }
+
+        .bg-cyan {
+            background-color: #0284c7;
+        }
+
+        .bg-indigo {
+            background-color: #4338ca;
+        }
+
+        .project-body {
+            padding: 24px;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 8px;
+            margin-bottom: 14px;
+        }
+
+        .project-body h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .project-body p {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        /* Card Kontak (Hubungi Saya) */
+        .contact-box {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 22px;
+            padding: 36px 24px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        }
+
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 14px;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            background-color: #ffffff;
+            color: #1e293b;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.2s;
+        }
+
+        .contact-btn:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-btn:hover {
+            border-color: #1d4ed8;
+            background-color: #f8fafc;
+            color: #1d4ed8;
+        }
+
+        .contact-btn i {
+            font-size: 1.25rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 24px 20px;
+            border-top: 1px solid #e2e8f0;
+            color: #64748b;
+            font-size: 0.9rem;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header id="beranda">
+        <a href="#beranda" class="logo"><span>Chofi</span>.pplg</a>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#skill">Skill</a>
+            <a href="#tugas">Tugas</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Bagian Tentang Saya -->
+        <section id="tentang">
+            <!-- Tempat Foto Profil -->
+            <div class="profile-wrapper">
+                <img src="1000083148.jpg" alt="Foto Profil Muhammad Chofi Azwari" class="profile-img">
+            </div>
+
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="underline"></div>
+            <p class="section-desc">
+                Halo! Saya Muhammad Chofi Azwari. Saat ini saya baru memulai perjalanan di dunia teknologi sebagai pelajar kelas 10 SMK jurusan PPLG. Saya tertarik mempelajari cara kerja sebuah website, logika pemrograman, dan desain antarmuka agar suatu hari nanti bisa membuat aplikasi yang bermanfaat.
+            </p>
+
+            <div class="info-card">
+                <div class="info-label">Sekolah</div>
+                <div class="info-value">SMK Negeri 2 Banjarmasin</div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-label">Jurusan</div>
+                <div class="info-value">Pengembangan Perangkat Lunak dan Gim (PPLG)</div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-label">Kelas</div>
+                <div class="info-value">X (Sepuluh) PPLG</div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-label">Hobi</div>
+                <div class="info-value">Bermain Game</div>
+            </div>
+        </section>
+
+        <!-- Bagian Yang Sedang Dipelajari -->
+        <section id="skill">
+            <h2 class="section-title">Yang Sedang Dipelajari</h2>
+            <div class="underline"></div>
+            <p class="section-desc">
+                Materi dasar kelas 10 SMK PPLG yang sedang saya tekuni saat ini
+            </p>
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>HTML & CSS Dasar</h3>
+                <p>Membuat struktur halaman web dan mengatur tampilan agar rapi di HP maupun laptop.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fa-regular fa-square-xmark"></i>
+                </div>
+                <h3>Logika Pemrograman</h3>
+                <p>Mempelajari algoritma dasar, flowchart, variabel, dan alur kerja program komputer.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <h3>Desain Dasar</h3>
+                <p>Membuat poster, presentasi, dan rancangan tampilan sederhana menggunakan Canva atau Figma.</p>
+            </div>
+        </section>
+
+        <!-- Bagian Tugas & Latihan -->
+        <section id="tugas">
+            <h2 class="section-title">Tugas & Latihan</h2>
+            <div class="underline"></div>
+            <p class="section-desc">
+                Kumpulan latihan praktik dan tugas sekolah yang sudah saya kerjakan
+            </p>
+
+            <div class="project-card">
+                <div class="project-banner bg-blue">
+                    Website Sederhana
+                </div>
+                <div class="project-body">
+                    <span class="badge">HTML & CSS</span>
+                    <h3>Website Sederhana</h3>
+                    <p>Latihan membuat halaman website sederhana pertama menggunakan struktur HTML dan pengaturan tampilan CSS.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-banner bg-cyan">
+                    Game Scratch Memecah Balon
+                </div>
+                <div class="project-body">
+                    <span class="badge">Logika & Scratch</span>
+                    <h3>Game Scratch Memecah Balon</h3>
+                    <p>Praktik membuat game interaktif memecahkan balon menggunakan blok kode, skor, dan logika dasar di Scratch.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-banner bg-indigo">
+                    Desain Poster & UI
+                </div>
+                <div class="project-body">
+                    <span class="badge">Tugas Sekolah</span>
+                    <h3>Desain Poster & UI</h3>
+                    <p>Membuat rancangan poster digital dan tampilan antarmuka aplikasi sederhana menggunakan Canva dan Figma.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Hubungi Saya -->
+        <section id="kontak">
+            <div class="contact-box">
+                <h2 class="section-title">Hubungi Saya</h2>
+                <div class="underline"></div>
+                <p class="section-desc">
+                    Jika ingin berkenalan, berdiskusi soal pelajaran PPLG, atau sekadar menyapa, silakan hubungi saya lewat kontak di bawah ini.
+                </p>
+
+                <a href="https://wa.me/6287753720508" target="_blank" class="contact-btn">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chofiflash@gmail.com" target="_blank" class="contact-btn">
+                    <i class="fa-solid fa-envelope"></i> Email
+                </a>
+
+                <a href="https://instagram.com/opitzy.1" target="_blank" class="contact-btn">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Muhammad Chofi Azwari - Siswa SMK PPLG
+    </footer>
+
+</body>
+</html>
